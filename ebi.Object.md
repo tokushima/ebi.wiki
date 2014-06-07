@@ -85,7 +85,7 @@ class Hoge extends \ebi\Object{
 $obj = new \abc\Hoge();
 $obj->abc('warn');
 var_dump($obj->abc());
-
+```
 
 結果
 
