@@ -40,17 +40,17 @@
 
 ##拡張メソッド
 
-| メソッド名			| 説明								|
-| ----------		| ----------						|
-| __find_conds__	| select時の追加条件					|
-| __before_save__	| 追加/更新の前に行う処理				|
-| __after_save__	| 追加/更新の後に行う処理				|
-| __before_create__	| 追加の前に行う処理					|
-| __after_create__	| 追加の後に行う処理					|
-| __before_update__	| 更新の前に行う処理					|
-| __after_update__	| 更新の後に行う処理					|
-| __before_delete__	| 削除の前に行う処理					|
-| __after_delete__	| 削除の後に行う処理					|
+| メソッド名				| 説明								|
+| ----------			| ----------						|
+| \__find_conds\__		| select時の追加条件					|
+| \__before_save\__		| 追加/更新の前に行う処理				|
+| \__after_save\__		| 追加/更新の後に行う処理				|
+| \__before_create\__	| 追加の前に行う処理					|
+| \__after_create\__	| 追加の後に行う処理					|
+| \__before_update\__	| 更新の前に行う処理					|
+| \__after_update\__	| 更新の後に行う処理					|
+| \__before_delete\__	| 削除の前に行う処理					|
+| \__after_delete\__	| 削除の後に行う処理					|
 
 
 ##拡張アクセサ
@@ -208,4 +208,3 @@ id,name,title,description,create_date,update_date
 id,name,title,description,create_date,update_date
 8,8,h,H,2011/07/03 14:04:05,2011/07/03 14:04:05
 ```
-
