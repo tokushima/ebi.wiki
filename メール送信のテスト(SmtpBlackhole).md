@@ -16,14 +16,10 @@
 \ebi\Conf::set_class_plugin([
 	'ebi.Mail'=>['ebi.SmtpBlackholeDao'] // プラグインを設定する
 ]);
-
+```
 
 ###テーブルを作成する
 
 ```
 php cmdman.php ebi.Dt::create_table --model ebi.SmtpBlackholeDao
 ```
-
-
-
-</rt:block>
