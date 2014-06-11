@@ -15,7 +15,7 @@ index.php
 <?php
 include 'vendor/autoload.php';
 
-(new \ebi\Flow())->execute([
+\ebi\Flow::app([
 	'patterns'=>[
 		''=>[
 			'action'=>function(){
