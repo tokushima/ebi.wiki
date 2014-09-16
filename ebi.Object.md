@@ -25,9 +25,6 @@ namespace abc;
 class Hoge extends \ebi\Object{
 	protected $abc;
 	
-	protected function __new__($i){
-		$this->abc = $i;
-	}
 	protected function __init__(){
 		$this->abc = $this->abc + 10;
 	}
