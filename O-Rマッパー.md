@@ -28,10 +28,9 @@
 | auto_code_add		| 新規登録時のみユニークなコードをセットする				| boolean	|
 
 ####auto_code_add
-> コードの桁数は max で指定する  
-コードの種類は ctype で指定する(alnum,alpha,digit)  
-コードを大文字にしたい場合は upper=>true を小文字にしたい場合は lower=>trueを指定する  
-生成したくないパターンがある場合は ignore_auto_code=>'00.+00' と正規表現で指定する
+> コードの桁数は max で指定する
+コードの種類は base で指定する 'base'=>'0123456789ABCDEF'
+生成したくないパターンがある場合は verify_****ではじく
 
 
 
